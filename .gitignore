@@ -1,0 +1,10 @@
+bin/
+obj/
+dist/
+.vs/
+.claude/
+*.user
+*.log
+TestResults/
+# Real records hold private serial numbers. Never commit one.
+RepairCheck-*.txt
