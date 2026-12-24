@@ -1,0 +1,25 @@
+<ResourceDictionary xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <SolidColorBrush x:Key="Page" Color="#F2F4F7"/>
+  <SolidColorBrush x:Key="Surface" Color="#FFFFFF"/>
+  <SolidColorBrush x:Key="Line" Color="#D9DEE6"/>
+  <SolidColorBrush x:Key="Ink" Color="#17202C"/>
+  <SolidColorBrush x:Key="Ink2" Color="#4A5667"/>
+  <SolidColorBrush x:Key="Blue" Color="#1D4F91"/>
+  <SolidColorBrush x:Key="BlueDown" Color="#163E73"/>
+  <SolidColorBrush x:Key="Green" Color="#17693F"/>
+  <SolidColorBrush x:Key="GreenBg" Color="#E2F3E9"/>
+  <SolidColorBrush x:Key="Red" Color="#A8261C"/>
+  <SolidColorBrush x:Key="RedBg" Color="#FBE7E5"/>
+  <SolidColorBrush x:Key="Grey" Color="#4A5667"/>
+  <SolidColorBrush x:Key="GreyBg" Color="#E8ECF1"/>
+  <SolidColorBrush x:Key="Amber" Color="#7A4B00"/>
+  <SolidColorBrush x:Key="AmberBg" Color="#FFF0D1"/>
+  <SolidColorBrush x:Key="Accent" Color="#1D4F91"/>
+  <SolidColorBrush x:Key="Edge" Color="#A9B3C1"/>
+  <SolidColorBrush x:Key="PillEdge" Color="Transparent"/>
+  <SolidColorBrush x:Key="Hover" Color="#E8ECF1"/>
+  <SolidColorBrush x:Key="OnBlue" Color="#FFFFFF"/>
+  <SolidColorBrush x:Key="OnBlue2" Color="#DCE6F4"/>
+  <SolidColorBrush x:Key="Veil" Color="#E6F2F4F7"/>
+  <SolidColorBrush x:Key="Track" Color="#D9DEE6"/>
+</ResourceDictionary>
