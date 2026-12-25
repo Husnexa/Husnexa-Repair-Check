@@ -72,6 +72,8 @@ English and Urdu are built in. To add a language, add `src/RepairCheck.Core/Lang
 
 Questions, problems or ideas: email **[support@husnexa.pk](mailto:support@husnexa.pk)** or [open an issue](https://github.com/Husnexa/Husnexa-Repair-Check/issues).
 
+Website: **[husnexa.pk/apps/repair-check](https://husnexa.pk/apps/repair-check/)**
+
 ## License
 
 [MIT](LICENSE) © 2026 M. Husnan (Husnexa)
