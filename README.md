@@ -68,6 +68,10 @@ All parts and numbers in these pictures are made up.
 `RepairCheck.exe --demo ram`, `--demo same` and `--demo buy` show simulated results.
 English and Urdu are built in. To add a language, add `src/RepairCheck.Core/Lang/xx.json` with the same keys as `en.json`.
 
+## Support
+
+Questions, problems or ideas: email **[support@husnexa.pk](mailto:support@husnexa.pk)** or [open an issue](https://github.com/Husnexa/Husnexa-Repair-Check/issues).
+
 ## License
 
 [MIT](LICENSE) © 2026 M. Husnan (Husnexa)
